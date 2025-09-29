@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.ccensino.preparatorio">
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/AppTheme">
+        <activity
+            android:name=".pdf12"
+            android:label="@string/title_activity_pdf12"
+            android:theme="@style/AppTheme.NoActionBar"></activity>
+        <activity
+            android:name=".pdf11"
+            android:label="@string/title_activity_pdf11"
+            android:theme="@style/AppTheme.NoActionBar" />
+        <activity
+            android:name=".pdf10"
+            android:label="@string/title_activity_pdf10"
+            android:theme="@style/AppTheme.NoActionBar" />
+        <activity
+            android:name=".pdf9"
+            android:label="@string/title_activity_pdf9"
+            android:theme="@style/AppTheme.NoActionBar" />
+        <activity
+            android:name=".pdf8"
+            android:label="@string/title_activity_pdf8"
+            android:theme="@style/AppTheme.NoActionBar" />
+        <activity
+            android:name=".pdf7"
+            android:label="@string/title_activity_pdf7"
+            android:theme="@style/AppTheme.NoActionBar" />
+        <activity
+            android:name=".pdf6"
+            android:label="@string/title_activity_pdf6"
+            android:theme="@style/AppTheme.NoActionBar" />
+        <activity
+            android:name=".pdf5"
+            android:label="@string/title_activity_pdf5"
+            android:theme="@style/AppTheme.NoActionBar" />
+        <activity
+            android:name=".pdf4"
+            android:label="@string/title_activity_pdf4"
+            android:theme="@style/AppTheme.NoActionBar" />
+        <activity
+            android:name=".pdf3"
+            android:label="@string/title_activity_pdf3"
+            android:theme="@style/AppTheme.NoActionBar" />
+        <activity
+            android:name=".pdf1"
+            android:label="@string/title_activity_pdf1"
+            android:theme="@style/AppTheme.NoActionBar" />
+        <activity
+            android:name=".pdf2"
+            android:label="@string/title_activity_pdf"
+            android:theme="@style/AppTheme.NoActionBar" />
+        <activity android:name="com.ccensino.preparatorio.login" />
+        <activity android:name=".ingles" />
+        <activity android:name=".literatura" />
+        <activity android:name=".filosofia" />
+        <activity android:name=".sociologia" />
+        <activity android:name=".geografia" />
+        <activity android:name=".historia" />
+        <activity android:name=".biologia" />
+        <activity android:name=".fisica" />
+        <activity android:name=".quimica" />
+        <activity android:name=".artes" />
+        <activity android:name=".portugues" />
+        <activity android:name=".matematica" />
+        <activity android:name=".matricula" />
+        <activity android:name=".Main" />
+        <activity android:name=".inicio">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+
+    <uses-permission android:name="android.permission.INTERNET" />
+
+</manifest>
